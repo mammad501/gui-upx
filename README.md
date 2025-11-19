@@ -1,48 +1,83 @@
-#mammad501 UPX GUI
+<div align="center">
 
-mammad501 UPX GUI is a modern and fully-featured graphical interface for UPX (Ultimate Packer for eXecutables), designed to make compressing, decompressing, and testing executables fast, easy, and visually intuitive.
+# 📦 mammad501 UPX GUI
 
-Features
+**A modern, fully-featured graphical interface for UPX (Ultimate Packer for eXecutables)**
 
-Full support for all UPX commands and options, including advanced, platform-specific, and backup settings.
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![UPX](https://img.shields.io/badge/UPX-Packer-orange?style=for-the-badge)](https://github.com/upx/upx)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-Drag & drop functionality for adding multiple executable files.
+<p align="center">
+  <a href="#features">Features</a> •
+  <a href="#installation">Installation</a> •
+  <a href="#usage">Usage</a> •
+  <a href="https://github.com/mammad501">Contact</a>
+</p>
 
-Progress bars for each file during compression/decompression.
+</div>
 
-Real-time output logs for detailed feedback.
+---
 
-Theme support with multiple professional, modern themes.
+## 📖 About The Project
 
-Ability to remove files from the list before processing.
+**mammad501 UPX GUI** is designed to make compressing, decompressing, and testing executables fast, easy, and visually intuitive.
 
-Automatically detects UPX in PATH or uses local upx.exe if available.
+While UPX is a powerful command-line tool, it can be daunting for some users. This GUI bridges that gap, offering ease of use, performance, and modern aesthetics. Whether you are a developer or a hobbyist, this tool provides a professional interface for all your executable packing needs.
 
-Displays file names and sizes in the list.
+## ✨ Key Features
 
-Easy-to-use tabs for main and advanced settings.
+* **🛠 Full Command Support:** Access all UPX commands including advanced, platform-specific, and backup settings.
+* **🖱️ Drag & Drop:** Easily add multiple executable files by simply dragging them into the window.
+* **📊 Real-time Feedback:** Visual progress bars for each file and detailed real-time output logs.
+* **🎨 Modern UI:** Choose from multiple professional themes to suit your taste.
+* **⚙️ Smart Detection:** Automatically detects UPX in your system PATH or uses a local `upx.exe`.
+* **📋 List Management:** View file names/sizes and easily remove files before processing.
+* **🧠 User Friendly:** Organized tabs for "Main" and "Advanced" settings to keep things clean.
 
-Footer with GitHub link for project reference.
+## 🚀 Installation
 
-Why Use This?
+Follow these steps to get the GUI running on your machine.
 
-This GUI makes UPX accessible even to users unfamiliar with command-line tools. It’s designed with ease-of-use, performance, and modern aesthetics in mind, providing a professional interface for a powerful executable packer.
+### Prerequisites
 
-Installation
+* **Python 3.9+** must be installed.
+* **UPX** (Optional but recommended: Add UPX to your PATH or place `upx.exe` in the project folder).
 
-Download or clone this repository.
+### Steps
 
-Ensure Python 3.9+ is installed.
+1.  **Clone the repository**
+    ```sh
+    git clone [https://github.com/mammad501/upx-gui.git](https://github.com/mammad501/upx-gui.git)
+    cd upx-gui
+    ```
 
-Install required packages:
+2.  **Install dependencies**
+    ```sh
+    pip install -r requirements.txt
+    ```
 
-pip install -r requirements.txt
+3.  **Run the application**
+    ```sh
+    python main.py
+    ```
 
+## 💡 Usage
 
-Run the GUI:
+1.  Run the script using the command above.
+2.  **Drag & Drop** your `.exe` or elf files into the list area.
+3.  Select your desired compression level in the **Settings** tab.
+4.  Click **Compress** or **Decompress**.
+5.  Watch the logs for status updates!
 
-python main.py
+## 👤 Author
 
-GitHub
+**mammad501**
 
-https://github.com/mammad501
+* GitHub: [@mammad501](https://github.com/mammad501)
+
+---
+
+<div align="center">
+  <sub>Built with ❤️ by mammad501</sub>
+</div>
